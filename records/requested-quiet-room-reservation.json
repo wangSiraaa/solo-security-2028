@@ -1,0 +1,34 @@
+{
+  "reservation_id": "RSV-QUIET-HARD-P1",
+  "office_id": "OFFICE-BIRCH-QUIET-01",
+  "room_id": "ROOM-QUIET",
+  "meeting_id": "MTG-HARD-PRIVATE-1",
+  "slot_id": "H-P1",
+  "applicant_id": "SPK-CHEN",
+  "created_by": "OFFICE-OP-02",
+  "created_at": "2028-03-15T08:35:00+08:00",
+  "start": "2028-03-15T09:00:00+08:00",
+  "end": "2028-03-15T09:30:00+08:00",
+  "status": "confirmed",
+  "plan_id": "HARD-QUIET-ROOM",
+  "reservation_kind": "supplementary_small_room_ownership",
+  "change": {
+    "changed_fields": ["room_id", "small_room_ownership"],
+    "field": "room_id",
+    "from_room_id": "ROOM-MAIN",
+    "to_room_id": "ROOM-QUIET",
+    "from_owner_meeting_id": "MTG-HARD-PRIVATE-1",
+    "to_owner_meeting_id": "MTG-HARD-PRIVATE-1",
+    "reason": "Assign the arrived first private speaker to the unique device-free small room; do not change agenda time, speaker, meeting id, or sequence."
+  },
+  "unchanged_fields": [
+    "meeting_id",
+    "slot_id",
+    "applicant_id",
+    "speaker_id",
+    "start",
+    "end",
+    "agenda_sequence"
+  ],
+  "note": "The requested supplementary reservation changes only the small-room attribution."
+}

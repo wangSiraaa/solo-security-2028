@@ -1,0 +1,25 @@
+{
+  "inspection_id": "SIM-CK-HARD-DISCHARGE-01",
+  "asset_id": "SIM-A12",
+  "station": "witness-discharge",
+  "result": "discharge_completed",
+  "observed_at": "2028-03-15T08:25:00+08:00",
+  "plan_id": "HARD-DISCHARGE",
+  "witnessed_by": "INSPECTOR-07",
+  "witness_seal": "WITNESS-SEAL-07-20280315-HD",
+  "observations": {
+    "profile": "discharge_completion",
+    "round": 1,
+    "event": "witnessed_discharge_completed",
+    "completed": true,
+    "kit_id": "KIT-CLASS-BIRCH-01",
+    "asset_ids": ["SIM-A12", "SIM-A13"],
+    "from_cells": 2,
+    "to_cells": 0,
+    "capacity_cells": 2,
+    "discharge_method": "bench fixture controlled discharge; no microphone connected",
+    "duration_seconds": 420,
+    "no_acoustic_sampling": true,
+    "note": "Supplementary observation requested for this shift: the discharge is visibly and witness-confirmed complete."
+  }
+}

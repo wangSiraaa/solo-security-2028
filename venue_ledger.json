@@ -1,0 +1,900 @@
+{
+  "schema_version": "venue-energy-ledger/1",
+  "description": "Local inspection ledger for the Birch classroom acoustic teaching kits, energy feasibility traces, room reservations, consent and meeting authorizations. All times are ISO-8601 with +08:00.",
+  "plans": [
+    {
+      "plan_id": "BASE",
+      "day": "2028-03-14",
+      "label": "基础日：实测余电一格且线已断；闭门发言留在原室，复电充能后上公开动手课",
+      "same_agenda_source": "AGENDA-BASE-20280314"
+    },
+    {
+      "plan_id": "HARD-DISCHARGE",
+      "day": "2028-03-15",
+      "label": "困难日方案甲：事前见证放电到零，先取得跨片段停采依据；09:30-10:30 复电占用一个完整时段充电",
+      "same_agenda_source": "AGENDA-HARD-20280315"
+    },
+    {
+      "plan_id": "HARD-QUIET-ROOM",
+      "day": "2028-03-15",
+      "label": "困难日方案乙：设备保持满电待命，第一位私谈转入唯一无设备小室；公开培训后凭耗电见证证明第二轮为空",
+      "same_agenda_source": "AGENDA-HARD-20280315"
+    }
+  ],
+  "units": {
+    "SIM-A12": {
+      "asset_id": "SIM-A12",
+      "model": "DemoScan-3",
+      "campus": "Birch",
+      "catalogue": "three-mode training fixture",
+      "kit_id": "KIT-CLASS-BIRCH-01",
+      "location_room_id": "ROOM-MAIN",
+      "registered_batch": "ORIGINAL-CLASS-LOAN",
+      "energy": {
+        "capacity_cells": 2,
+        "cell_unit": "grid cell",
+        "cost_per_sample_segment": 2,
+        "bench_certification_id": "BENCH-CERT-BIRCH-01-20280313",
+        "bench_station": "bench-B-02",
+        "certified_at": "2028-03-13T16:20:00+08:00",
+        "certified_by": "BENCH-ENG-03",
+        "note": "Bench-certified ceiling is two cells; one sampling segment consumes exactly two cells; capacitor retains charge across segments."
+      }
+    },
+    "SIM-A13": {
+      "asset_id": "SIM-A13",
+      "model": "DemoScan-3",
+      "campus": "Birch",
+      "catalogue": "second analog acoustic teaching set",
+      "kit_id": "KIT-CLASS-BIRCH-01",
+      "location_room_id": "ROOM-MAIN",
+      "registered_batch": "ORIGINAL-CLASS-LOAN",
+      "energy": {
+        "capacity_cells": 2,
+        "cell_unit": "grid cell",
+        "cost_per_sample_segment": 2,
+        "bench_certification_id": "BENCH-CERT-BIRCH-01-20280313",
+        "bench_station": "bench-B-02",
+        "certified_at": "2028-03-13T16:20:00+08:00",
+        "certified_by": "BENCH-ENG-03",
+        "note": "Same borrowed classroom kit and synchronized bench calibration."
+      }
+    },
+    "SIM-N2801": {
+      "asset_id": "SIM-N2801",
+      "model": "AnalogVoice-X2",
+      "campus": "Birch",
+      "catalogue": "newly registered analog acoustic aid",
+      "location_room_id": "ROOM-MAIN",
+      "registered_batch": "BATCH-NEW-20280316",
+      "registered_at": "2028-03-16T07:50:00+08:00",
+      "energy": {"capacity_cells": 2, "cost_per_sample_segment": 2, "bench_certification_id": "BENCH-CERT-N28-20280316"}
+    },
+    "SIM-N2802": {
+      "asset_id": "SIM-N2802",
+      "model": "AnalogVoice-X2",
+      "campus": "Birch",
+      "catalogue": "newly registered analog acoustic aid",
+      "location_room_id": "ROOM-MAIN",
+      "registered_batch": "BATCH-NEW-20280316",
+      "registered_at": "2028-03-16T07:50:00+08:00",
+      "energy": {"capacity_cells": 2, "cost_per_sample_segment": 2, "bench_certification_id": "BENCH-CERT-N28-20280316"}
+    },
+    "SIM-N2803": {
+      "asset_id": "SIM-N2803",
+      "model": "AnalogVoice-X2",
+      "campus": "Birch",
+      "catalogue": "newly registered analog acoustic aid",
+      "location_room_id": "ROOM-MAIN",
+      "registered_batch": "BATCH-NEW-20280316",
+      "registered_at": "2028-03-16T07:50:00+08:00",
+      "energy": {"capacity_cells": 2, "cost_per_sample_segment": 2, "bench_certification_id": "BENCH-CERT-N28-20280316"}
+    },
+    "SIM-N2804": {
+      "asset_id": "SIM-N2804",
+      "model": "AnalogVoice-X2",
+      "campus": "Birch",
+      "catalogue": "newly registered analog acoustic aid",
+      "location_room_id": "ROOM-MAIN",
+      "registered_batch": "BATCH-NEW-20280316",
+      "registered_at": "2028-03-16T07:50:00+08:00",
+      "energy": {"capacity_cells": 2, "cost_per_sample_segment": 2, "bench_certification_id": "BENCH-CERT-N28-20280316"}
+    },
+    "SIM-N2805": {
+      "asset_id": "SIM-N2805",
+      "model": "AnalogVoice-X2",
+      "campus": "Birch",
+      "catalogue": "newly registered analog acoustic aid",
+      "location_room_id": "ROOM-MAIN",
+      "registered_batch": "BATCH-NEW-20280316",
+      "registered_at": "2028-03-16T07:50:00+08:00",
+      "energy": {"capacity_cells": 2, "cost_per_sample_segment": 2, "bench_certification_id": "BENCH-CERT-N28-20280316"}
+    },
+    "SIM-N2806": {
+      "asset_id": "SIM-N2806",
+      "model": "AnalogVoice-X2",
+      "campus": "Birch",
+      "catalogue": "newly registered analog acoustic aid",
+      "location_room_id": "ROOM-MAIN",
+      "registered_batch": "BATCH-NEW-20280316",
+      "registered_at": "2028-03-16T07:50:00+08:00",
+      "energy": {"capacity_cells": 2, "cost_per_sample_segment": 2, "bench_certification_id": "BENCH-CERT-N28-20280316"}
+    }
+  },
+  "inspections": {
+    "SIM-CK-4": {
+      "inspection_id": "SIM-CK-4",
+      "asset_id": "SIM-A12",
+      "station": "intake",
+      "result": "observed",
+      "observations": {"profile": "reading", "round": 4}
+    },
+    "SIM-CK-BASE-READ-01": {
+      "inspection_id": "SIM-CK-BASE-READ-01",
+      "asset_id": "SIM-A12",
+      "station": "bench-B-02",
+      "result": "observed",
+      "observed_at": "2028-03-14T08:40:00+08:00",
+      "plan_id": "BASE",
+      "witnessed_by": "INSPECTOR-07",
+      "observations": {
+        "profile": "energy_reading",
+        "round": 1,
+        "kit_id": "KIT-CLASS-BIRCH-01",
+        "asset_ids": ["SIM-A12", "SIM-A13"],
+        "soc_cells": 1,
+        "capacity_cells": 2,
+        "power_connected": false,
+        "cord_state": "unplugged",
+        "note": "Base-day arrival measured residual one cell; wall line is disconnected."
+      }
+    },
+    "SIM-CK-BASE-CORD-01": {
+      "inspection_id": "SIM-CK-BASE-CORD-01",
+      "asset_id": "SIM-A12",
+      "station": "room-audit",
+      "result": "observed",
+      "observed_at": "2028-03-14T09:45:00+08:00",
+      "plan_id": "BASE",
+      "witnessed_by": "INSPECTOR-07",
+      "observations": {
+        "profile": "energy_reading",
+        "round": 2,
+        "kit_id": "KIT-CLASS-BIRCH-01",
+        "asset_ids": ["SIM-A12", "SIM-A13"],
+        "soc_cells": 1,
+        "capacity_cells": 2,
+        "power_connected": false,
+        "cord_state": "still_unplugged",
+        "note": "End of closed speech; no recharge interval occurred inside the talk."
+      }
+    },
+    "SIM-CK-BASE-CHARGE-01": {
+      "inspection_id": "SIM-CK-BASE-CHARGE-01",
+      "asset_id": "SIM-A12",
+      "station": "bench-B-02",
+      "result": "charge_completed",
+      "observed_at": "2028-03-14T11:00:00+08:00",
+      "plan_id": "BASE",
+      "witnessed_by": "INSPECTOR-07",
+      "observations": {
+        "profile": "charge_witness",
+        "event": "charge_completed",
+        "power_interval_id": "PWR-BASE-CHARGE-01",
+        "from_cells": 1,
+        "to_cells": 2,
+        "completed": true
+      }
+    },
+    "SIM-CK-BASE-PUBLIC-DRAIN": {
+      "inspection_id": "SIM-CK-BASE-PUBLIC-DRAIN",
+      "asset_id": "SIM-A12",
+      "station": "room-audit",
+      "result": "observed",
+      "observed_at": "2028-03-14T12:15:00+08:00",
+      "plan_id": "BASE",
+      "witnessed_by": "INSPECTOR-07",
+      "observations": {
+        "profile": "energy_consumption_witness",
+        "segment_id": "SEG-BASE-PUBLIC",
+        "soc_before_cells": 2,
+        "soc_after_cells": 0,
+        "delta_cells": -2,
+        "note": "Consented public hands-on class used one two-cell sampling segment."
+      }
+    },
+    "SIM-CK-HARD-START": {
+      "inspection_id": "SIM-CK-HARD-START",
+      "asset_id": "SIM-A12",
+      "station": "bench-B-02",
+      "result": "observed",
+      "observed_at": "2028-03-15T08:00:00+08:00",
+      "plan_ids": ["HARD-DISCHARGE", "HARD-QUIET-ROOM"],
+      "witnessed_by": "INSPECTOR-07",
+      "observations": {
+        "profile": "energy_reading",
+        "round": 1,
+        "kit_id": "KIT-CLASS-BIRCH-01",
+        "asset_ids": ["SIM-A12", "SIM-A13"],
+        "soc_cells": 2,
+        "capacity_cells": 2,
+        "power_connected": false,
+        "cord_state": "disconnected",
+        "note": "Both hard-day operating modes start from full two cells and disconnected external power."
+      }
+    },
+    "SIM-CK-HARD-DISCHARGE-01": {
+      "inspection_id": "SIM-CK-HARD-DISCHARGE-01",
+      "asset_id": "SIM-A12",
+      "station": "witness-discharge",
+      "result": "discharge_completed",
+      "observed_at": "2028-03-15T08:25:00+08:00",
+      "plan_id": "HARD-DISCHARGE",
+      "witnessed_by": "INSPECTOR-07",
+      "witness_seal": "WITNESS-SEAL-07-20280315-HD",
+      "observations": {
+        "profile": "discharge_completion",
+        "round": 1,
+        "event": "witnessed_discharge_completed",
+        "completed": true,
+        "kit_id": "KIT-CLASS-BIRCH-01",
+        "asset_ids": ["SIM-A12", "SIM-A13"],
+        "from_cells": 2,
+        "to_cells": 0,
+        "capacity_cells": 2,
+        "discharge_method": "bench fixture controlled discharge; no microphone connected",
+        "duration_seconds": 420,
+        "no_acoustic_sampling": true,
+        "note": "Supplementary observation requested for this shift: the discharge is visibly and witness-confirmed complete."
+      }
+    },
+    "SIM-CK-HARD-CHARGE-A": {
+      "inspection_id": "SIM-CK-HARD-CHARGE-A",
+      "asset_id": "SIM-A12",
+      "station": "bench-B-02",
+      "result": "charge_completed",
+      "observed_at": "2028-03-15T10:30:00+08:00",
+      "plan_id": "HARD-DISCHARGE",
+      "witnessed_by": "INSPECTOR-07",
+      "observations": {
+        "profile": "charge_witness",
+        "event": "charge_completed",
+        "power_interval_id": "PWR-HA-CHARGE",
+        "from_cells": 0,
+        "to_cells": 2,
+        "completed": true,
+        "slot_consumed": "09:30-10:30",
+        "note": "Reconnecting after the witnessed discharge consumes one full scheduling slot."
+      }
+    },
+    "SIM-CK-HARD-PUB-DRAIN": {
+      "inspection_id": "SIM-CK-HARD-PUB-DRAIN",
+      "asset_id": "SIM-A12",
+      "station": "room-audit",
+      "result": "observed",
+      "observed_at": "2028-03-15T11:30:00+08:00",
+      "plan_ids": ["HARD-DISCHARGE", "HARD-QUIET-ROOM"],
+      "witnessed_by": "INSPECTOR-07",
+      "observations": {
+        "profile": "energy_consumption_witness",
+        "segment_id": "SEG-H-PUB",
+        "soc_before_cells": 2,
+        "soc_after_cells": 0,
+        "delta_cells": -2,
+        "note": "Public training consumed the only two-cell segment; this narrows the second private round."
+      }
+    },
+    "SIM-CK-HARD-P2-READ": {
+      "inspection_id": "SIM-CK-HARD-P2-READ",
+      "asset_id": "SIM-A12",
+      "station": "room-audit",
+      "result": "observed",
+      "observed_at": "2028-03-15T12:15:00+08:00",
+      "plan_ids": ["HARD-DISCHARGE", "HARD-QUIET-ROOM"],
+      "witnessed_by": "INSPECTOR-07",
+      "observations": {
+        "profile": "energy_reading",
+        "round": 3,
+        "kit_id": "KIT-CLASS-BIRCH-01",
+        "asset_ids": ["SIM-A12", "SIM-A13"],
+        "soc_cells": 0,
+        "power_connected": false,
+        "note": "End of second private talk; no recharge occurred after the public drain."
+      }
+    }
+  },
+  "power_intervals": [
+    {
+      "power_interval_id": "PWR-BASE-CHARGE-01",
+      "plan_id": "BASE",
+      "kit_id": "KIT-CLASS-BIRCH-01",
+      "asset_ids": ["SIM-A12", "SIM-A13"],
+      "start": "2028-03-14T10:00:00+08:00",
+      "end": "2028-03-14T11:00:00+08:00",
+      "connected": true,
+      "purpose": "Reconnect wall power after the closed speech and restore the capacitor before the public class.",
+      "inspection_id": "SIM-CK-BASE-CHARGE-01"
+    },
+    {
+      "power_interval_id": "PWR-HA-CHARGE",
+      "plan_id": "HARD-DISCHARGE",
+      "kit_id": "KIT-CLASS-BIRCH-01",
+      "asset_ids": ["SIM-A12", "SIM-A13"],
+      "start": "2028-03-15T09:30:00+08:00",
+      "end": "2028-03-15T10:30:00+08:00",
+      "connected": true,
+      "purpose": "One full slot used to reconnect and charge after the witnessed discharge.",
+      "inspection_id": "SIM-CK-HARD-CHARGE-A"
+    }
+  ],
+  "energy_events": [
+    {
+      "event_id": "EE-BASE-READ-01",
+      "plan_id": "BASE",
+      "kit_id": "KIT-CLASS-BIRCH-01",
+      "asset_ids": ["SIM-A12", "SIM-A13"],
+      "at": "2028-03-14T08:40:00+08:00",
+      "kind": "reading",
+      "soc_after": 1,
+      "power_connected": false,
+      "inspection_id": "SIM-CK-BASE-READ-01"
+    },
+    {
+      "event_id": "EE-BASE-CORD-01",
+      "plan_id": "BASE",
+      "kit_id": "KIT-CLASS-BIRCH-01",
+      "asset_ids": ["SIM-A12", "SIM-A13"],
+      "at": "2028-03-14T09:45:00+08:00",
+      "kind": "reading",
+      "soc_after": 1,
+      "power_connected": false,
+      "inspection_id": "SIM-CK-BASE-CORD-01"
+    },
+    {
+      "event_id": "EE-BASE-CHARGE-01",
+      "plan_id": "BASE",
+      "kit_id": "KIT-CLASS-BIRCH-01",
+      "asset_ids": ["SIM-A12", "SIM-A13"],
+      "at": "2028-03-14T11:00:00+08:00",
+      "kind": "charge_completed",
+      "soc_before": 1,
+      "soc_after": 2,
+      "power_connected": true,
+      "inspection_id": "SIM-CK-BASE-CHARGE-01"
+    },
+    {
+      "event_id": "EE-BASE-PUBLIC-DRAIN",
+      "plan_id": "BASE",
+      "kit_id": "KIT-CLASS-BIRCH-01",
+      "asset_ids": ["SIM-A12", "SIM-A13"],
+      "at": "2028-03-14T12:15:00+08:00",
+      "kind": "consumption_witness",
+      "soc_before": 2,
+      "soc_after": 0,
+      "power_connected": false,
+      "inspection_id": "SIM-CK-BASE-PUBLIC-DRAIN"
+    },
+    {
+      "event_id": "EE-HARD-START",
+      "plan_ids": ["HARD-DISCHARGE", "HARD-QUIET-ROOM"],
+      "kit_id": "KIT-CLASS-BIRCH-01",
+      "asset_ids": ["SIM-A12", "SIM-A13"],
+      "at": "2028-03-15T08:00:00+08:00",
+      "kind": "reading",
+      "soc_after": 2,
+      "power_connected": false,
+      "inspection_id": "SIM-CK-HARD-START"
+    },
+    {
+      "event_id": "EE-HA-DISCHARGE",
+      "plan_id": "HARD-DISCHARGE",
+      "kit_id": "KIT-CLASS-BIRCH-01",
+      "asset_ids": ["SIM-A12", "SIM-A13"],
+      "at": "2028-03-15T08:25:00+08:00",
+      "kind": "witnessed_discharge",
+      "soc_before": 2,
+      "soc_after": 0,
+      "power_connected": false,
+      "inspection_id": "SIM-CK-HARD-DISCHARGE-01",
+      "note": "The requested discharge-completion observation is the state anchor."
+    },
+    {
+      "event_id": "EE-HA-CHARGE",
+      "plan_id": "HARD-DISCHARGE",
+      "kit_id": "KIT-CLASS-BIRCH-01",
+      "asset_ids": ["SIM-A12", "SIM-A13"],
+      "at": "2028-03-15T10:30:00+08:00",
+      "kind": "charge_completed",
+      "soc_before": 0,
+      "soc_after": 2,
+      "power_connected": true,
+      "inspection_id": "SIM-CK-HARD-CHARGE-A"
+    },
+    {
+      "event_id": "EE-HARD-PUB-DRAIN",
+      "plan_ids": ["HARD-DISCHARGE", "HARD-QUIET-ROOM"],
+      "kit_id": "KIT-CLASS-BIRCH-01",
+      "asset_ids": ["SIM-A12", "SIM-A13"],
+      "at": "2028-03-15T11:30:00+08:00",
+      "kind": "consumption_witness",
+      "soc_before": 2,
+      "soc_after": 0,
+      "power_connected": false,
+      "inspection_id": "SIM-CK-HARD-PUB-DRAIN"
+    },
+    {
+      "event_id": "EE-HARD-P2-READ",
+      "plan_ids": ["HARD-DISCHARGE", "HARD-QUIET-ROOM"],
+      "kit_id": "KIT-CLASS-BIRCH-01",
+      "asset_ids": ["SIM-A12", "SIM-A13"],
+      "at": "2028-03-15T12:15:00+08:00",
+      "kind": "reading",
+      "soc_after": 0,
+      "power_connected": false,
+      "inspection_id": "SIM-CK-HARD-P2-READ"
+    }
+  ],
+  "sampling_segments": [
+    {
+      "segment_id": "SEG-BASE-CLOSED",
+      "plan_id": "BASE",
+      "meeting_id": "MTG-BASE-CLOSED",
+      "slot_id": "BASE-CLOSED",
+      "start": "2028-03-14T09:00:00+08:00",
+      "end": "2028-03-14T09:45:00+08:00",
+      "room_id": "ROOM-MAIN",
+      "asset_ids": ["SIM-A12", "SIM-A13"],
+      "cost_cells": 2,
+      "device_present": true,
+      "purpose": "Closed-door speech that does not require recording consent."
+    },
+    {
+      "segment_id": "SEG-BASE-PUBLIC",
+      "plan_id": "BASE",
+      "meeting_id": "MTG-BASE-PUBLIC",
+      "slot_id": "BASE-PUBLIC",
+      "start": "2028-03-14T11:15:00+08:00",
+      "end": "2028-03-14T12:15:00+08:00",
+      "room_id": "ROOM-MAIN",
+      "asset_ids": ["SIM-A12", "SIM-A13"],
+      "cost_cells": 2,
+      "device_present": true,
+      "purpose": "Consented public hands-on class."
+    },
+    {
+      "segment_id": "SEG-HA-P1",
+      "plan_id": "HARD-DISCHARGE",
+      "meeting_id": "MTG-HARD-PRIVATE-1",
+      "slot_id": "H-P1",
+      "start": "2028-03-15T09:00:00+08:00",
+      "end": "2028-03-15T09:30:00+08:00",
+      "room_id": "ROOM-MAIN",
+      "asset_ids": ["SIM-A12", "SIM-A13"],
+      "cost_cells": 2,
+      "device_present": true,
+      "purpose": "First private talk under witnessed-discharge operating plan."
+    },
+    {
+      "segment_id": "SEG-HA-PUB",
+      "plan_id": "HARD-DISCHARGE",
+      "meeting_id": "MTG-HARD-PUBLIC",
+      "slot_id": "H-PUB",
+      "start": "2028-03-15T10:30:00+08:00",
+      "end": "2028-03-15T11:30:00+08:00",
+      "room_id": "ROOM-MAIN",
+      "asset_ids": ["SIM-A12", "SIM-A13"],
+      "cost_cells": 2,
+      "device_present": true,
+      "purpose": "Public training requiring the analog teaching kit."
+    },
+    {
+      "segment_id": "SEG-HA-P2",
+      "plan_id": "HARD-DISCHARGE",
+      "meeting_id": "MTG-HARD-PRIVATE-2",
+      "slot_id": "H-P2",
+      "start": "2028-03-15T11:45:00+08:00",
+      "end": "2028-03-15T12:15:00+08:00",
+      "room_id": "ROOM-MAIN",
+      "asset_ids": ["SIM-A12", "SIM-A13"],
+      "cost_cells": 2,
+      "device_present": true,
+      "purpose": "Second private talk after public training drained the kit."
+    },
+    {
+      "segment_id": "SEG-HB-P1",
+      "plan_id": "HARD-QUIET-ROOM",
+      "meeting_id": "MTG-HARD-PRIVATE-1",
+      "slot_id": "H-P1",
+      "start": "2028-03-15T09:00:00+08:00",
+      "end": "2028-03-15T09:30:00+08:00",
+      "room_id": "ROOM-QUIET",
+      "asset_ids": ["SIM-A12", "SIM-A13"],
+      "cost_cells": 2,
+      "device_present": false,
+      "effective_room_source": "RSV-QUIET-HARD-P1",
+      "purpose": "First private speaker moved to the only device-free small room."
+    },
+    {
+      "segment_id": "SEG-HB-PUB",
+      "plan_id": "HARD-QUIET-ROOM",
+      "meeting_id": "MTG-HARD-PUBLIC",
+      "slot_id": "H-PUB",
+      "start": "2028-03-15T10:30:00+08:00",
+      "end": "2028-03-15T11:30:00+08:00",
+      "room_id": "ROOM-MAIN",
+      "asset_ids": ["SIM-A12", "SIM-A13"],
+      "cost_cells": 2,
+      "device_present": true,
+      "purpose": "Public training remains in the original classroom with the kit."
+    },
+    {
+      "segment_id": "SEG-HB-P2",
+      "plan_id": "HARD-QUIET-ROOM",
+      "meeting_id": "MTG-HARD-PRIVATE-2",
+      "slot_id": "H-P2",
+      "start": "2028-03-15T11:45:00+08:00",
+      "end": "2028-03-15T12:15:00+08:00",
+      "room_id": "ROOM-MAIN",
+      "asset_ids": ["SIM-A12", "SIM-A13"],
+      "cost_cells": 2,
+      "device_present": true,
+      "purpose": "Second private talk stays in the original room after the consumption witness proves zero charge."
+    }
+  ],
+  "rooms": {
+    "ROOM-MAIN": {
+      "room_id": "ROOM-MAIN",
+      "name": "Birch Classroom 1 / 原借教室",
+      "office_id": "OFFICE-BIRCH-CLASS-01",
+      "has_analog_aids": true,
+      "contains_kit": "KIT-CLASS-BIRCH-01",
+      "available_for_agenda": true
+    },
+    "ROOM-QUIET": {
+      "room_id": "ROOM-QUIET",
+      "name": "唯一无设备小室",
+      "office_id": "OFFICE-BIRCH-QUIET-01",
+      "has_analog_aids": false,
+      "capacity": 4,
+      "available_windows": [
+        {"start": "2028-03-15T08:00:00+08:00", "end": "2028-03-15T18:00:00+08:00"},
+        {"start": "2028-03-16T08:00:00+08:00", "end": "2028-03-16T18:00:00+08:00"}
+      ]
+    }
+  },
+  "meetings": {
+    "MTG-BASE-CLOSED": {
+      "meeting_id": "MTG-BASE-CLOSED",
+      "agenda_id": "AGENDA-BASE-20280314",
+      "day": "2028-03-14",
+      "title": "基础日闭门策略发言",
+      "type": "closed_door_speech",
+      "recording_policy": "no_recording_consent_required",
+      "speaker_id": "SPK-LIN",
+      "default_room_id": "ROOM-MAIN",
+      "consent_required": false
+    },
+    "MTG-BASE-PUBLIC": {
+      "meeting_id": "MTG-BASE-PUBLIC",
+      "agenda_id": "AGENDA-BASE-20280314",
+      "day": "2028-03-14",
+      "title": "基础日获准公开动手课",
+      "type": "public_hands_on",
+      "recording_policy": "consent_required",
+      "speaker_id": "SPK-ZHOU",
+      "room_id": "ROOM-MAIN",
+      "consent_id": "CONSENT-BASE-PUB-01"
+    },
+    "MTG-HARD-PRIVATE-1": {
+      "meeting_id": "MTG-HARD-PRIVATE-1",
+      "agenda_id": "AGENDA-HARD-20280315",
+      "day": "2028-03-15",
+      "title": "困难日第一轮私谈",
+      "type": "private_talk",
+      "recording_policy": "no_recording_consent_required",
+      "speaker_id": "SPK-CHEN",
+      "speaker_room_consent": "accepts ROOM-MAIN or ROOM-QUIET",
+      "sequence": 1
+    },
+    "MTG-HARD-PUBLIC": {
+      "meeting_id": "MTG-HARD-PUBLIC",
+      "agenda_id": "AGENDA-HARD-20280315",
+      "day": "2028-03-15",
+      "title": "困难日公开培训",
+      "type": "public_training",
+      "recording_policy": "consent_required",
+      "speaker_id": "SPK-HAN",
+      "room_id": "ROOM-MAIN",
+      "requires_kit": "KIT-CLASS-BIRCH-01",
+      "consent_id": "CONSENT-HARD-PUB-01",
+      "sequence": 2
+    },
+    "MTG-HARD-PRIVATE-2": {
+      "meeting_id": "MTG-HARD-PRIVATE-2",
+      "agenda_id": "AGENDA-HARD-20280315",
+      "day": "2028-03-15",
+      "title": "困难日第二轮私谈",
+      "type": "private_talk",
+      "recording_policy": "no_recording_consent_required",
+      "speaker_id": "SPK-WEI",
+      "speaker_room_consent": "accepts ROOM-MAIN or ROOM-QUIET",
+      "sequence": 3
+    },
+    "MTG-NEW-BATCH-20280316": {
+      "meeting_id": "MTG-NEW-BATCH-20280316",
+      "agenda_id": "AGENDA-NEW-BATCH-20280316",
+      "day": "2028-03-16",
+      "title": "新登记设备批次会议",
+      "type": "batch_device_agenda",
+      "office_query_number": "OFFICE-BIRCH-QUIET-01",
+      "note": "Six previously unregistered devices were enrolled in BATCH-NEW-20280316."
+    }
+  },
+  "consent_roster": [
+    {"consent_id": "CONSENT-BASE-PUB-01", "meeting_id": "MTG-BASE-PUBLIC", "subject_id": "SPK-ZHOU", "role": "speaker", "status": "granted", "scope": "public hands-on recording"},
+    {"consent_id": "CONSENT-HARD-PUB-01", "meeting_id": "MTG-HARD-PUBLIC", "subject_id": "SPK-HAN", "role": "speaker", "status": "granted", "scope": "public training recording"},
+    {"consent_id": "CONSENT-BATCH-S2", "meeting_id": "MTG-NEW-BATCH-20280316", "subject_id": "SPK-N2", "role": "speaker", "status": "granted", "scope": "public demo recording"},
+    {"consent_id": "CONSENT-BATCH-S3-DENY", "meeting_id": "MTG-NEW-BATCH-20280316", "subject_id": "SPK-N3", "role": "speaker", "status": "denied", "scope": "classroom recording withdrawn"},
+    {"consent_id": "CONSENT-BATCH-S5", "meeting_id": "MTG-NEW-BATCH-20280316", "subject_id": "SPK-N5", "role": "speaker", "status": "granted", "scope": "afternoon public hands-on recording"}
+  ],
+  "reservations": [
+    {
+      "reservation_id": "RSV-QUIET-HARD-P1",
+      "office_id": "OFFICE-BIRCH-QUIET-01",
+      "room_id": "ROOM-QUIET",
+      "meeting_id": "MTG-HARD-PRIVATE-1",
+      "slot_id": "H-P1",
+      "applicant_id": "SPK-CHEN",
+      "created_by": "OFFICE-OP-02",
+      "created_at": "2028-03-15T08:35:00+08:00",
+      "start": "2028-03-15T09:00:00+08:00",
+      "end": "2028-03-15T09:30:00+08:00",
+      "status": "confirmed",
+      "plan_id": "HARD-QUIET-ROOM",
+      "reservation_kind": "supplementary_small_room_ownership",
+      "change": {
+        "changed_fields": ["room_id", "small_room_ownership"],
+        "field": "room_id",
+        "from_room_id": "ROOM-MAIN",
+        "to_room_id": "ROOM-QUIET",
+        "from_owner_meeting_id": "MTG-HARD-PRIVATE-1",
+        "to_owner_meeting_id": "MTG-HARD-PRIVATE-1",
+        "reason": "Assign the arrived first private speaker to the unique device-free small room; do not change agenda time, speaker, meeting id, or sequence."
+      },
+      "unchanged_fields": ["meeting_id", "slot_id", "applicant_id", "speaker_id", "start", "end", "agenda_sequence"],
+      "note": "The requested supplementary reservation changes only the small-room attribution."
+    },
+    {
+      "reservation_id": "RSV-QUIET-BATCH-S1",
+      "office_id": "OFFICE-BIRCH-QUIET-01",
+      "room_id": "ROOM-QUIET",
+      "meeting_id": "MTG-NEW-BATCH-20280316",
+      "slot_id": "BATCH-S1",
+      "applicant_id": "SPK-N1",
+      "created_by": "OFFICE-OP-02",
+      "created_at": "2028-03-16T07:30:00+08:00",
+      "start": "2028-03-16T09:00:00+08:00",
+      "end": "2028-03-16T09:30:00+08:00",
+      "status": "confirmed"
+    },
+    {
+      "reservation_id": "RSV-MAIN-BATCH-S2",
+      "office_id": "OFFICE-BIRCH-CLASS-01",
+      "room_id": "ROOM-MAIN",
+      "meeting_id": "MTG-NEW-BATCH-20280316",
+      "slot_id": "BATCH-S2",
+      "applicant_id": "SPK-N2",
+      "created_by": "OFFICE-OP-02",
+      "created_at": "2028-03-16T07:31:00+08:00",
+      "start": "2028-03-16T09:40:00+08:00",
+      "end": "2028-03-16T10:30:00+08:00",
+      "status": "confirmed"
+    },
+    {
+      "reservation_id": "RSV-MAIN-BATCH-S3",
+      "office_id": "OFFICE-BIRCH-CLASS-01",
+      "room_id": "ROOM-MAIN",
+      "meeting_id": "MTG-NEW-BATCH-20280316",
+      "slot_id": "BATCH-S3",
+      "applicant_id": "SPK-N3",
+      "created_by": "OFFICE-OP-02",
+      "created_at": "2028-03-16T07:32:00+08:00",
+      "start": "2028-03-16T10:40:00+08:00",
+      "end": "2028-03-16T11:10:00+08:00",
+      "status": "confirmed"
+    },
+    {
+      "reservation_id": "RSV-QUIET-BATCH-S4",
+      "office_id": "OFFICE-BIRCH-QUIET-01",
+      "room_id": "ROOM-QUIET",
+      "meeting_id": "MTG-NEW-BATCH-20280316",
+      "slot_id": "BATCH-S4",
+      "applicant_id": "SPK-N4",
+      "created_by": "OFFICE-OP-02",
+      "created_at": "2028-03-16T07:33:00+08:00",
+      "start": "2028-03-16T11:20:00+08:00",
+      "end": "2028-03-16T11:50:00+08:00",
+      "status": "confirmed"
+    },
+    {
+      "reservation_id": "RSV-QUIET-BATCH-S4-OTHER",
+      "office_id": "OFFICE-BIRCH-QUIET-01",
+      "room_id": "ROOM-QUIET",
+      "meeting_id": "MTG-OTHER-APPLICANT",
+      "slot_id": "OTHER-QUIET-BLOCK",
+      "applicant_id": "SPK-OTHER",
+      "created_by": "OFFICE-OP-03",
+      "created_at": "2028-03-16T08:05:00+08:00",
+      "start": "2028-03-16T11:00:00+08:00",
+      "end": "2028-03-16T12:00:00+08:00",
+      "status": "confirmed",
+      "note": "Second applicant's earlier reservation creates a real overlap for BATCH-S4."
+    },
+    {
+      "reservation_id": "RSV-MAIN-BATCH-S5",
+      "office_id": "OFFICE-BIRCH-CLASS-01",
+      "room_id": "ROOM-MAIN",
+      "meeting_id": "MTG-NEW-BATCH-20280316",
+      "slot_id": "BATCH-S5",
+      "applicant_id": "SPK-N5",
+      "created_by": "OFFICE-OP-02",
+      "created_at": "2028-03-16T07:34:00+08:00",
+      "start": "2028-03-16T13:00:00+08:00",
+      "end": "2028-03-16T13:30:00+08:00",
+      "status": "confirmed"
+    }
+  ],
+  "meeting_slots": [
+    {
+      "slot_id": "BATCH-S1",
+      "meeting_id": "MTG-NEW-BATCH-20280316",
+      "sequence": 1,
+      "title": "新设备批次闭门开场",
+      "start": "2028-03-16T09:00:00+08:00",
+      "end": "2028-03-16T09:30:00+08:00",
+      "room_id": "ROOM-QUIET",
+      "speaker_id": "SPK-N1",
+      "device_asset_ids": [],
+      "requires_devices": false,
+      "recording": {"required": false, "consent_status": "not_required"},
+      "reservation_id": "RSV-QUIET-BATCH-S1",
+      "agenda_status": "confirmed"
+    },
+    {
+      "slot_id": "BATCH-S2",
+      "meeting_id": "MTG-NEW-BATCH-20280316",
+      "sequence": 2,
+      "title": "三台新教具公开动手演示",
+      "start": "2028-03-16T09:40:00+08:00",
+      "end": "2028-03-16T10:30:00+08:00",
+      "room_id": "ROOM-MAIN",
+      "speaker_id": "SPK-N2",
+      "device_asset_ids": ["SIM-N2801", "SIM-N2802", "SIM-N2803"],
+      "requires_devices": true,
+      "recording": {"required": true, "consent_status": "granted", "consent_id": "CONSENT-BATCH-S2"},
+      "reservation_id": "RSV-MAIN-BATCH-S2",
+      "agenda_status": "confirmed"
+    },
+    {
+      "slot_id": "BATCH-S3",
+      "meeting_id": "MTG-NEW-BATCH-20280316",
+      "sequence": 3,
+      "title": "课堂录制分享但发言人未同意",
+      "start": "2028-03-16T10:40:00+08:00",
+      "end": "2028-03-16T11:10:00+08:00",
+      "room_id": "ROOM-MAIN",
+      "speaker_id": "SPK-N3",
+      "device_asset_ids": ["SIM-N2804", "SIM-N2805"],
+      "requires_devices": true,
+      "recording": {"required": true, "consent_status": "denied", "consent_id": "CONSENT-BATCH-S3-DENY"},
+      "reservation_id": "RSV-MAIN-BATCH-S3",
+      "agenda_status": "confirmed"
+    },
+    {
+      "slot_id": "BATCH-S4",
+      "meeting_id": "MTG-NEW-BATCH-20280316",
+      "sequence": 4,
+      "title": "无录制闭门评议但小室被占",
+      "start": "2028-03-16T11:20:00+08:00",
+      "end": "2028-03-16T11:50:00+08:00",
+      "room_id": "ROOM-QUIET",
+      "speaker_id": "SPK-N4",
+      "device_asset_ids": [],
+      "requires_devices": false,
+      "recording": {"required": false, "consent_status": "not_required"},
+      "reservation_id": "RSV-QUIET-BATCH-S4",
+      "agenda_status": "confirmed"
+    },
+    {
+      "slot_id": "BATCH-S5",
+      "meeting_id": "MTG-NEW-BATCH-20280316",
+      "sequence": 5,
+      "title": "午后获准公开动手课",
+      "start": "2028-03-16T13:00:00+08:00",
+      "end": "2028-03-16T13:30:00+08:00",
+      "room_id": "ROOM-MAIN",
+      "speaker_id": "SPK-N5",
+      "device_asset_ids": ["SIM-N2806", "SIM-N2801"],
+      "requires_devices": true,
+      "recording": {"required": true, "consent_status": "granted", "consent_id": "CONSENT-BATCH-S5"},
+      "reservation_id": "RSV-MAIN-BATCH-S5",
+      "agenda_status": "confirmed"
+    }
+  ],
+  "room_status_snapshots": [
+    {"office_id": "OFFICE-BIRCH-QUIET-01", "at": "2028-03-15T09:15:00+08:00", "purpose": "First private talk is using the small room."},
+    {"office_id": "OFFICE-BIRCH-QUIET-01", "at": "2028-03-15T11:00:00+08:00", "purpose": "Second applicant queries office number before the second private round."},
+    {"office_id": "OFFICE-BIRCH-QUIET-01", "at": "2028-03-16T11:25:00+08:00", "purpose": "Batch S4 attempted at the same time as the other confirmed reservation."}
+  ],
+  "schedule_decisions": [
+    {
+      "plan_id": "BASE",
+      "meeting_id": "MTG-BASE-CLOSED",
+      "slot_id": "BASE-CLOSED",
+      "effective_room_id": "ROOM-MAIN",
+      "decision": "Leave the closed speech in the original room.",
+      "certificate_id": "STOP-SIM-A12-BASE-SEG-BASE-CLOSED",
+      "reason": "Exact residual one cell is below the two-cell segment cost and the cord is disconnected throughout the talk."
+    },
+    {
+      "plan_id": "BASE",
+      "meeting_id": "MTG-BASE-PUBLIC",
+      "slot_id": "BASE-PUBLIC",
+      "effective_room_id": "ROOM-MAIN",
+      "decision": "Reconnect during 10:00-11:00, witness charge to two cells, then hold consented public hands-on class.",
+      "reason": "Recording consent granted; bench energy history supports one two-cell segment."
+    },
+    {
+      "plan_id": "HARD-DISCHARGE",
+      "meeting_id": "MTG-HARD-PRIVATE-1",
+      "slot_id": "H-P1",
+      "effective_room_id": "ROOM-MAIN",
+      "decision": "Perform witnessed discharge before the agenda and keep P1 in the original room.",
+      "certificate_id": "STOP-SIM-A12-HARD-DISCHARGE-SEG-HA-P1",
+      "reason": "Discharge completion anchor is zero at 08:25; no charging interval overlaps P1."
+    },
+    {
+      "plan_id": "HARD-DISCHARGE",
+      "meeting_id": "MTG-HARD-PUBLIC",
+      "slot_id": "H-PUB",
+      "effective_room_id": "ROOM-MAIN",
+      "decision": "Use the mandatory 09:30-10:30 recharge slot, then run the consented public training at 10:30.",
+      "reason": "Charge witness restores two cells; public training is the authorized sampling segment."
+    },
+    {
+      "plan_id": "HARD-DISCHARGE",
+      "meeting_id": "MTG-HARD-PRIVATE-2",
+      "slot_id": "H-P2",
+      "effective_room_id": "ROOM-MAIN",
+      "decision": "Keep P2 in the original room after the public drain witness.",
+      "certificate_id": "STOP-SIM-A12-HARD-DISCHARGE-SEG-HA-P2",
+      "reason": "Public segment leaves exactly zero cells and no recharge occurs before P2."
+    },
+    {
+      "plan_id": "HARD-QUIET-ROOM",
+      "meeting_id": "MTG-HARD-PRIVATE-1",
+      "slot_id": "H-P1",
+      "effective_room_id": "ROOM-QUIET",
+      "decision": "Move SPK-CHEN to the unique device-free small room and record RSV-QUIET-HARD-P1.",
+      "certificate_id": "STOP-SIM-A12-HARD-QUIET-ROOM-SEG-HB-P1",
+      "reason": "The small room has no teaching aids and no device movement; the reservation occupies it for 09:00-09:30."
+    },
+    {
+      "plan_id": "HARD-QUIET-ROOM",
+      "meeting_id": "MTG-HARD-PUBLIC",
+      "slot_id": "H-PUB",
+      "effective_room_id": "ROOM-MAIN",
+      "decision": "Keep the public training in the original room with the full kit.",
+      "reason": "Consent granted and the kit is registered and located in ROOM-MAIN."
+    },
+    {
+      "plan_id": "HARD-QUIET-ROOM",
+      "meeting_id": "MTG-HARD-PRIVATE-2",
+      "slot_id": "H-P2",
+      "effective_room_id": "ROOM-MAIN",
+      "decision": "Keep SPK-WEI in the original room after the 11:30 consumption witness.",
+      "certificate_id": "STOP-SIM-A12-HARD-QUIET-ROOM-SEG-HB-P2",
+      "reason": "The witnessed 2-to-0 drain makes a two-cell segment impossible in P2; office query shows QUIET is free but not needed."
+    }
+  ]
+}
